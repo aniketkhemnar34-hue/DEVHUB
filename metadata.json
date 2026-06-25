@@ -1,0 +1,6 @@
+{
+  "name": "Developer Hub",
+  "description": "All-in-One Developer Tools including Code Formatter, JSON Validator, Regex Tester, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
